@@ -325,9 +325,63 @@
             </a>
         </div>
     </div>
-
-    <body onclick="CloseDropdown()">
-    </body>
+    <main dir="rtl" class="bg-[#141414] py-16 px-4" onclick="CloseDropdown()">
+        <section class="mb-16">
+            <div class="text-white flex flex-col gap-2 sm:gap-4 rounded-xl w-fit mx-auto">
+                <p class="m-0 text-center rounded-xl"><span class="font-bold text-main">موسیقی</span> تنها هنری است که
+                    با خود از بهشت آورده ایم و به بهشت می‌بریم.</p>
+                <p class="text-end m-0 ml-2 sm:ml-0 text-main font-bold rounded-xl">شوستاکوییچ</p>
+            </div>
+        </section>
+        <div>
+            <section class="bg-white rounded-xl mx-auto max-w-2xl pb-4">
+                <div
+                    class="flex flex-row-reverse justify-between border-dashed border-b-2 border-r-0 border-l-0 border-t-0 border-gray-400 p-4 sm:px-8 pt-5 cursor-pointer hover:text-main transition-colors duration-300">
+                    <span>
+                        <i data-lucide="chevron-down"></i>
+                    </span>
+                    <div>
+                        <span>1.</span>
+                        <span>مبانی موسیقی</span>
+                    </div>
+                </div>
+                <ul class="list-none flex flex-col gap-6 p-4 m-0 sm:px-12">
+                    <li class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                        <span>تعاریف</span>
+                        <i data-lucide="move-left"></i>
+                    </li>
+                    <li class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                        <span>نت‌ها و نت‌ها روی پیانو</span>
+                        <i data-lucide="move-left"></i>
+                    </li>
+                    <li class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                        <span>خطوط حامل</span>
+                        <i data-lucide="move-left"></i>
+                    </li>
+                    <li class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                        <span>سرکلید</span>
+                        <i data-lucide="move-left"></i>
+                    </li>
+                    <li class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                        <span>پرده و نیم‌پرده</span>
+                        <i data-lucide="move-left"></i>
+                    </li>
+                    <li class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                        <span>دیز، بمل و بکار</span>
+                        <i data-lucide="move-left"></i>
+                    </li>
+                    <li class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                        <span>شکل و ارزش زمانی نت‌ها و سکوت‌ها</span>
+                        <i data-lucide="move-left"></i>
+                    </li>
+                    <li class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                        <span>میزان‌ها</span>
+                        <i data-lucide="move-left"></i>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </main>
     <footer class="footer" onclick="CancelShowingAboutBox(), CloseDropdown()" id="footer">
         <form>
             <div class="footer__news">
@@ -407,5 +461,7 @@
 <script src="/Header/Header.js"></script>
 <script src="/Footer/Footer.js"></script>
 <script src="/Dependencies/lottie-player.js"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="/src/icons.js" defer></script>
 
 </html>
