@@ -328,13 +328,14 @@
     <main dir="rtl" class="bg-[#141414] py-16 px-4 grow" onclick="CloseDropdown()">
         <section class="mb-16">
             <div class="text-white flex flex-col gap-2 sm:gap-4 rounded-xl w-fit mx-auto">
-                <p class="m-0 text-center rounded-xl md:text-lg"><span class="font-bold text-main">موسیقی</span> تنها هنری است که
+                <p class="m-0 text-center rounded-xl md:text-lg"><span class="font-bold text-main">موسیقی</span> تنها
+                    هنری است که
                     با خود از بهشت آورده ایم و به بهشت می‌بریم.</p>
                 <p class="text-end m-0 ml-2 sm:ml-0 text-main font-bold rounded-xl">شوستاکوییچ</p>
             </div>
         </section>
-        <div>
-            <section class="bg-white rounded-xl mx-auto max-w-2xl">
+        <div class="flex flex-col gap-8 pt-10 pb-30">
+            <section class="bg-white rounded-xl mx-auto max-w-2xl w-full">
                 <div class="flex flex-row-reverse justify-between p-4 sm:px-8 pt-5 cursor-pointer hover:text-main transition-colors duration-300"
                     onclick="DropdownHandler(1)">
                     <span>
@@ -387,6 +388,104 @@
                             <li
                                 class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
                                 <span>میزان‌ها</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-white rounded-xl mx-auto max-w-2xl w-full">
+                <div class="flex flex-row-reverse justify-between p-4 sm:px-8 pt-5 cursor-pointer hover:text-main transition-colors duration-300"
+                    onclick="DropdownHandler(2)">
+                    <span>
+                        <i data-lucide="chevron-down" class="transition-[rotate]" id="dropdownIcon-2"></i>
+                    </span>
+                    <div>
+                        <span>2.</span>
+                        <span>فواصل موسیقیایی</span>
+                    </div>
+                </div>
+                <div id="dropdown-2" class="grid grid-rows-[0fr] transition-[grid-template-rows]">
+                    <div class="overflow-hidden">
+                        <ul
+                            class="list-none flex flex-col gap-6 p-4 m-0 sm:px-12 pb-8  border-dashed border-t-2 border-r-0 border-l-0 border-b-0 border-gray-400">
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>تعاریف</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>شکل کلی فواصل</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>انواع فواصل</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>قواعد کلی</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>معکوس فواصل</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>فواصل مطبوع و نامطبوع</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-white rounded-xl mx-auto max-w-2xl w-full">
+                <div class="flex flex-row-reverse justify-between p-4 sm:px-8 pt-5 cursor-pointer hover:text-main transition-colors duration-300"
+                    onclick="DropdownHandler(3)">
+                    <span>
+                        <i data-lucide="chevron-down" class="transition-[rotate]" id="dropdownIcon-3"></i>
+                    </span>
+                    <div>
+                        <span>3.</span>
+                        <span>گام‌های موسیقیایی</span>
+                    </div>
+                </div>
+                <div id="dropdown-3" class="grid grid-rows-[0fr] transition-[grid-template-rows]">
+                    <div class="overflow-hidden">
+                        <ul
+                            class="list-none flex flex-col gap-6 p-4 m-0 sm:px-12 pb-8  border-dashed border-t-2 border-r-0 border-l-0 border-b-0 border-gray-400">
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>تعاریف</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>انواع گام‌ها</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>دایره گام‌ها</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>قواعد کلی</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>گام‌های آنارمونیک</span>
+                                <i data-lucide="move-left"></i>
+                            </li>
+                            <li
+                                class="flex justify-between items-center cursor-pointer hover:text-main transition-colors duration-300">
+                                <span>گام‌های کروماتیک</span>
                                 <i data-lucide="move-left"></i>
                             </li>
                         </ul>
