@@ -2,6 +2,10 @@ import { DOMs } from "/get-started/DOMs.js"
 
 let step = 1
 const htmlTag = document.getElementById("content")
+//*Check user level data in localStorage for redirect user to last step
+if (localStorage.getItem("userLevel")) {
+    step = 7
+}
 //*Set primary DOM and listeners
 SetDOM()
 SetAddEventListeners()
