@@ -358,8 +358,28 @@
             </div>
             <div
                 class="grid grid-cols-1 md:grid-cols-2 justify-items-stretch content-stretch gap-12 md:gap-16 lg:gap-24 mt-18 mb-16 px-4 sm:px-12 md:px-16 lg:px-24">
-                <div class="main__welcome__parts__quizzes part" onmouseover="MouseOverQuizzesHandler()"
-                    onmouseleave="MouseLeaveQuizzesHandler()">
+                <div class="main__welcome__parts__education part">
+                    <div>
+                        <img src="/images/home/education.webp" alt="Education" class="w-full">
+                    </div>
+                    <div class="main__welcome__parts__education__title partTitle text-main" id="educationPartTitle"
+                        onclick="GoToEducationPage(), ChangePage()">
+                        آموزش
+                    </div>
+                    <div class="main__welcome__parts__education__text partText">
+                        در بخش آموزش می‌توانید با مفاهیم و مبانی تئوری موسیقی آشنا شوید و موضوعات مختلف را به‌صورت
+                        مرحله‌به‌مرحله یاد بگیرید. مطالب آموزشی همراه با توضیحات و مثال‌های مرتبط ارائه شده‌اند تا درک
+                        عمیق‌تری از ساختار موسیقی و ارتباط میان مفاهیم آن به دست آورید.
+                    </div>
+                    <div class="flex items-center gap-1 cursor-pointer sm:text-lg lg:text-base xl:text-lg hover:scale-110 transition-all text-main w-fit"
+                        onclick="GoToEducationPage(), ChangePage()">
+                        <p>
+                            ورود به بخش آموزش
+                        </p>
+                        <i data-lucide="move-left" class="mt-0.5"></i>
+                    </div>
+                </div>
+                <div class="main__welcome__parts__quizzes part">
                     <div>
                         <img src="/images/home/quizzes.webp" alt="Quizzes" class="w-full">
                     </div>
@@ -381,8 +401,7 @@
                         <i data-lucide="move-left" class="mt-0.5"></i>
                     </div>
                 </div>
-                <div class="main__welcome__parts__piano part" onmouseover="MouseOverPianoHandler()"
-                    onmouseleave="MouseLeavePianoHandler()">
+                <div class="main__welcome__parts__piano part">
                     <div>
                         <img src="/images/home/piano.webp" alt="Piano" class="w-full">
                     </div>
@@ -404,8 +423,7 @@
                         <i data-lucide="move-left" class="mt-0.5"></i>
                     </div>
                 </div>
-                <div class="main__welcome__parts__steps part" onmouseover="MouseOverStepsHandler()"
-                    onmouseleave="MouseLeaveStepsHandler()">
+                <div class="main__welcome__parts__steps part">
                     <div>
                         <img src="/images/home/steps.webp" alt="Scales" class="w-full">
                     </div>
@@ -427,8 +445,8 @@
                         <i data-lucide="move-left" class="mt-0.5"></i>
                     </div>
                 </div>
-                <div class="main__welcome__parts__distances part" onmouseover="MouseOverDistancesHandler()"
-                    onmouseleave="MouseLeaveDistancesHandler()">
+                <div class="main__welcome__parts__distances part md:col-span-2 md:w-1/2 md:justify-self-center"
+                    onmouseover="MouseOverDistancesHandler()" onmouseleave="MouseLeaveDistancesHandler()">
                     <div>
                         <img src="/images/home/distances.webp" alt="Intervals" class="w-full">
                     </div>

@@ -125,6 +125,9 @@
 .z-999 {
   z-index: 999;
 }
+.col-span-2 {
+  grid-column: span 2 / span 2;
+}
 .container {
   width: 100%;
   @media (width >= 40rem) {
@@ -635,6 +638,9 @@
 }
 :where(.space-x-reverse > :not(:last-child)) {
   --tw-space-x-reverse: 1;
+}
+.justify-self-center {
+  justify-self: center;
 }
 .overflow-hidden {
   overflow: hidden;
@@ -1404,6 +1410,12 @@
   }
 }
 @media (width >= 48rem) {
+  .md\:col-span-2 {
+    grid-column: span 2 / span 2;
+  }
+  .md\:w-1\/2 {
+    width: calc(1 / 2 * 100%);
+  }
   .md\:w-10 {
     width: calc(var(--spacing) * 10);
   }
@@ -1445,6 +1457,9 @@
     --tw-space-x-reverse: 0;
     margin-inline-start: calc(calc(var(--spacing) * 20) * var(--tw-space-x-reverse));
     margin-inline-end: calc(calc(var(--spacing) * 20) * calc(1 - var(--tw-space-x-reverse)));
+  }
+  .md\:justify-self-center {
+    justify-self: center;
   }
   .md\:rounded-2xl {
     border-radius: var(--radius-2xl);
@@ -1506,6 +1521,9 @@
   .lg\:block {
     display: block;
   }
+  .lg\:grid {
+    display: grid;
+  }
   .lg\:w-24 {
     width: calc(var(--spacing) * 24);
   }
@@ -1520,6 +1538,9 @@
   }
   .lg\:grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .lg\:place-content-center {
     place-content: center;
@@ -1638,6 +1659,9 @@
   }
   .xl\:grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .xl\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .xl\:grid-cols-4 {
     grid-template-columns: repeat(4, minmax(0, 1fr));
