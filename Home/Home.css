@@ -30,6 +30,8 @@ body {
     height: 20vh;
     max-height: 140px;
     margin-left: 1.5vw;
+    padding-left: 30px;
+    padding-right: 30px;
 }
 
 .main__welcome__company {
@@ -41,6 +43,8 @@ body {
     color: white;
     font-style: italic;
     font-size: small;
+    padding-left: 30px;
+    padding-right: 30px;
 }
 
 .main__welcome__company__logo {
@@ -65,49 +69,26 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: 8vh;
+    margin-top: 3rem;
 }
 
 #icon {
     width: 5.5vw;
 }
 
-.main__welcome__parts {
-    margin-top: 10vh;
-    display: flex;
-    justify-content: space-between;
-    margin-left: 1vw;
-    margin-right: 1vw;
-}
-
-.main__welcome__parts__distances {
-    font-size: 14.5px;
-}
-
-.main__welcome__parts__steps {
-    font-size: 14.5px;
-}
-
-
-.main__welcome__parts__piano {
-    font-size: 13.5px;
-}
-
-.main__welcome__parts__quizzes {
-    font-size: 14.5px;
-}
-
 .part {
-    width: 15vw;
     direction: rtl;
     text-align: start;
-    border: 1px black solid;
     border-radius: 12px;
-    padding: 12px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
     background-color: black;
     color: white;
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     gap: 10px;
     margin-left: 2vw;
     opacity: 0.7;
@@ -125,18 +106,14 @@ body {
     transition-property: color;
     transition-timing-function: var(--default-transition-timing-function);
     transition-duration: 180ms;
+    width: fit-content;
 }
 
 .partText {
     display: -webkit-box;
-    -webkit-line-clamp: 3;
-    line-clamp: 3;
     -webkit-box-orient: vertical;
     overflow: hidden;
-}
-
-.part:hover {
-    transform: rotate(7deg);
+    line-height: 1.8;
 }
 
 .SVGArrow {
@@ -157,42 +134,16 @@ body {
     .main__welcome__company {
         margin-right: 0vw;
     }
-
-    .part {
-        width: 75vw;
-        margin-left: 0vw;
-        margin-top: 0vh;
-    }
-
-    .main__welcome__parts {
-        justify-content: center;
-        display: flex;
-        align-items: center;
-        flex-direction: column-reverse;
-        gap: 5vh;
-    }
 }
 
 @media(max-width:1100px) and (min-width:400px) {
-    .part {
-        width: 75vw;
-        margin-left: 0vw;
-        margin-top: 0vh;
-    }
-
-    .part:hover {
-        transform: rotate(2deg);
-    }
-
-    .main__welcome__parts {
-        justify-content: center;
-        display: flex;
-        align-items: center;
-        flex-direction: column-reverse;
-        gap: 20px;
-    }
-
     #icon {
         width: 15vw;
+    }
+}
+
+@media(max-width:900px){
+    .part {
+        padding: 10px;
     }
 }

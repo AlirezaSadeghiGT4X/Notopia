@@ -334,7 +334,7 @@
                 </lottie-player>
             </div>
         </div>
-        <div class="main__welcome">
+        <div class="main__welcome flex flex-col gap-2">
             <div class="main__welcome__company">
                 By
                 <img src="images/GOODBYELogo.webp" class="main__welcome__company__logo" alt="GOODBYE-Company Logo">
@@ -353,138 +353,101 @@
                     class="px-6 py-2 text-lg border-none rounded-xl shadow-md hover:shadow-none shadow-white cursor-pointer bg-linear-to-r from-main to-main hover:to-white transition duration-500"
                     onclick="GoToGetStartedPage(), ChangePage()" id="hero">!یادگیری را شروع کن</button>
             </div>
-            <div class="main__welcome__parts">
+            <div class="mt-10 text-gray-200 animate-bounce">
+                <i data-lucide="chevrons-down" class="w-7 h-7"></i>
+            </div>
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 justify-items-stretch content-stretch gap-12 md:gap-16 lg:gap-24 mt-18 mb-16 px-4 sm:px-12 md:px-16 lg:px-24">
                 <div class="main__welcome__parts__quizzes part" onmouseover="MouseOverQuizzesHandler()"
-                    onmouseleave="MouseLeaveQuizzesHandler()" onclick="GoToQuizzesPage(), ChangePage()">
-                    <div class="main__welcome__parts__quizzes__title partTitle" id="quizzesPartTitle"
-                        onclick="GoToQuizzesPage()">
-                        کوییزها
-                        <svg onmouseover="MouseOverQuizzesHandler()" class="SVGArrow" width="20px" height="20px"
-                            viewBox="0 -6.5 38 38" version="1.1" xmlns="http://www.w3.org/2000/svg"
-                            xmlns:xlink="http://www.w3.org/1999/xlink" fill="#ffffff" stroke="#ffffff">
-                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                            <g id="SVGRepo_iconCarrier">
-                                <title>left-arrow</title>
-                                <desc>Created with Sketch.</desc>
-                                <g id="icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-                                    <g id="ui-gambling-website-lined-icnos-casinoshunter4"
-                                        transform="translate(-1641.000000, -158.000000)" fill="#ffffff"
-                                        fill-rule="nonzero">
-                                        <g id="1" transform="translate(1350.000000, 120.000000)">
-                                            <path
-                                                d="M317.812138,38.5802109 L328.325224,49.0042713 L328.41312,49.0858421 C328.764883,49.4346574 328.96954,49.8946897 329,50.4382227 L328.998248,50.6209428 C328.97273,51.0514917 328.80819,51.4628128 328.48394,51.8313977 L328.36126,51.9580208 L317.812138,62.4197891 C317.031988,63.1934036 315.770571,63.1934036 314.990421,62.4197891 C314.205605,61.6415481 314.205605,60.3762573 314.990358,59.5980789 L322.274264,52.3739093 L292.99947,52.3746291 C291.897068,52.3746291 291,51.4850764 291,50.3835318 C291,49.2819872 291.897068,48.3924345 292.999445,48.3924345 L322.039203,48.3917152 L314.990421,41.4019837 C314.205605,40.6237427 314.205605,39.3584519 314.990421,38.5802109 C315.770571,37.8065964 317.031988,37.8065964 317.812138,38.5802109 Z"
-                                                id="left-arrow"
-                                                transform="translate(310.000000, 50.500000) scale(-1, 1) translate(-310.000000, -50.500000) ">
-                                            </path>
-                                        </g>
-                                    </g>
-                                </g>
-                            </g>
-                        </svg>
+                    onmouseleave="MouseLeaveQuizzesHandler()">
+                    <div>
+                        <img src="/images/home/quizzes.webp" alt="Quizzes" class="w-full">
                     </div>
-                    <div class="main__welcome__parts__quizzes__text partText" onclick="GoToQuizzesPage()">
-                        با پاسخ دادن به کوییزهای فواصل و گام‌ها روی پیانو، یادگیری خود را عملی می‌کنید و می‌سنجید.
+                    <div class="main__welcome__parts__quizzes__title partTitle text-main" id="quizzesPartTitle"
+                        onclick="GoToQuizzesPage(), ChangePage()">
+                        کوییزها
+                    </div>
+                    <div class="main__welcome__parts__quizzes__text partText">
+                        با پاسخ دادن به کوییزهای تعاملی فواصل و گام‌ها روی پیانو، آموخته‌های خود را از حالت تئوری به
+                        تمرین عملی تبدیل کنید. در این بخش می‌توانید دانش خود را درباره فاصله‌های موسیقی و ساختار گام‌ها
+                        به چالش بکشید، پاسخ‌هایتان را بررسی کنید و با تمرین و تکرار، درک دقیق‌تر و تسلط بیشتری بر مفاهیم
+                        تئوری موسیقی به دست آورید.
+                    </div>
+                    <div class="flex items-center gap-1 cursor-pointer sm:text-lg lg:text-base xl:text-lg hover:scale-110 transition-all text-main w-fit"
+                        onclick="GoToQuizzesPage(), ChangePage()">
+                        <p>
+                            ورود به بخش کوییز‌ها
+                        </p>
+                        <i data-lucide="move-left" class="mt-0.5"></i>
                     </div>
                 </div>
                 <div class="main__welcome__parts__piano part" onmouseover="MouseOverPianoHandler()"
-                    onmouseleave="MouseLeavePianoHandler()" onclick="GoToPianoPage(), ChangePage()">
-                    <div class="main__welcome__parts__piano__title partTitle" id="pianoPartTitle"
-                        onclick="GoToPianoPage()">
-                        پیانو مجازی
-                        <svg onmouseover="MouseOverPianoHandler()" class="SVGArrow" width="20px" height="20px"
-                            viewBox="0 -6.5 38 38" version="1.1" xmlns="http://www.w3.org/2000/svg"
-                            xmlns:xlink="http://www.w3.org/1999/xlink" fill="#ffffff" stroke="#ffffff">
-                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                            <g id="SVGRepo_iconCarrier">
-                                <title>left-arrow</title>
-                                <desc>Created with Sketch.</desc>
-                                <g id="icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-                                    <g id="ui-gambling-website-lined-icnos-casinoshunter3"
-                                        transform="translate(-1641.000000, -158.000000)" fill="#ffffff"
-                                        fill-rule="nonzero">
-                                        <g id="1" transform="translate(1350.000000, 120.000000)">
-                                            <path
-                                                d="M317.812138,38.5802109 L328.325224,49.0042713 L328.41312,49.0858421 C328.764883,49.4346574 328.96954,49.8946897 329,50.4382227 L328.998248,50.6209428 C328.97273,51.0514917 328.80819,51.4628128 328.48394,51.8313977 L328.36126,51.9580208 L317.812138,62.4197891 C317.031988,63.1934036 315.770571,63.1934036 314.990421,62.4197891 C314.205605,61.6415481 314.205605,60.3762573 314.990358,59.5980789 L322.274264,52.3739093 L292.99947,52.3746291 C291.897068,52.3746291 291,51.4850764 291,50.3835318 C291,49.2819872 291.897068,48.3924345 292.999445,48.3924345 L322.039203,48.3917152 L314.990421,41.4019837 C314.205605,40.6237427 314.205605,39.3584519 314.990421,38.5802109 C315.770571,37.8065964 317.031988,37.8065964 317.812138,38.5802109 Z"
-                                                id="left-arrow"
-                                                transform="translate(310.000000, 50.500000) scale(-1, 1) translate(-310.000000, -50.500000) ">
-                                            </path>
-                                        </g>
-                                    </g>
-                                </g>
-                            </g>
-                        </svg>
+                    onmouseleave="MouseLeavePianoHandler()">
+                    <div>
+                        <img src="/images/home/piano.webp" alt="Piano" class="w-full">
                     </div>
-                    <div class="main__welcome__parts__piano__text partText" onclick="GoToPianoPage()">
-                        با کلیک یا لمس هر کلید، صدای نت متناظر پخش می‌شود و امکان تمرین و نواختن آزاد پیانو به‌صورت
-                        آنلاین فراهم است.
+                    <div class="main__welcome__parts__piano__title partTitle text-main" id="pianoPartTitle"
+                        onclick="GoToPianoPage(), ChangePage()">
+                        پیانو مجازی
+                    </div>
+                    <div class="main__welcome__parts__piano__text partText">
+                        با کلیک یا لمس هر یک از کلیدهای پیانو، صدای نت متناظر با آن پخش می‌شود. می‌توانید نت‌های مختلف
+                        را بشناسید و امتحان کنید، ملودی‌های دلخواه خود را بنوازید و با ترکیب صداها، تجربه‌ای آزاد از
+                        نوازندگی پیانو داشته باشید. این بخش امکان تمرین و نواختن آنلاین را بدون نیاز به پیانوی واقعی
+                        فراهم می‌کند.
+                    </div>
+                    <div class="flex items-center gap-1 cursor-pointer sm:text-lg lg:text-base xl:text-lg hover:scale-110 transition-all text-main w-fit"
+                        onclick="GoToPianoPage(), ChangePage()">
+                        <p>
+                            ورود به بخش پیانو
+                        </p>
+                        <i data-lucide="move-left" class="mt-0.5"></i>
                     </div>
                 </div>
                 <div class="main__welcome__parts__steps part" onmouseover="MouseOverStepsHandler()"
-                    onmouseleave="MouseLeaveStepsHandler()" onclick="GoToStepsPage(), ChangePage()">
-                    <div class="main__welcome__parts__steps__title partTitle" id="stepsPartTitle"
-                        onclick="GoToStepsPage()">
-                        گام ها
-                        <svg onmouseover="MouseOverHandler2()" class="SVGArrow" width="20px" height="20px"
-                            viewBox="0 -6.5 38 38" version="1.1" xmlns="http://www.w3.org/2000/svg"
-                            xmlns:xlink="http://www.w3.org/1999/xlink" fill="#ffffff" stroke="#ffffff">
-                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                            <g id="SVGRepo_iconCarrier">
-                                <title>left-arrow</title>
-                                <desc>Created with Sketch.</desc>
-                                <g id="icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-                                    <g id="ui-gambling-website-lined-icnos-casinoshunter2"
-                                        transform="translate(-1641.000000, -158.000000)" fill="#ffffff"
-                                        fill-rule="nonzero">
-                                        <g id="1" transform="translate(1350.000000, 120.000000)">
-                                            <path
-                                                d="M317.812138,38.5802109 L328.325224,49.0042713 L328.41312,49.0858421 C328.764883,49.4346574 328.96954,49.8946897 329,50.4382227 L328.998248,50.6209428 C328.97273,51.0514917 328.80819,51.4628128 328.48394,51.8313977 L328.36126,51.9580208 L317.812138,62.4197891 C317.031988,63.1934036 315.770571,63.1934036 314.990421,62.4197891 C314.205605,61.6415481 314.205605,60.3762573 314.990358,59.5980789 L322.274264,52.3739093 L292.99947,52.3746291 C291.897068,52.3746291 291,51.4850764 291,50.3835318 C291,49.2819872 291.897068,48.3924345 292.999445,48.3924345 L322.039203,48.3917152 L314.990421,41.4019837 C314.205605,40.6237427 314.205605,39.3584519 314.990421,38.5802109 C315.770571,37.8065964 317.031988,37.8065964 317.812138,38.5802109 Z"
-                                                id="left-arrow"
-                                                transform="translate(310.000000, 50.500000) scale(-1, 1) translate(-310.000000, -50.500000) ">
-                                            </path>
-                                        </g>
-                                    </g>
-                                </g>
-                            </g>
-                        </svg>
+                    onmouseleave="MouseLeaveStepsHandler()">
+                    <div>
+                        <img src="/images/home/steps.webp" alt="Scales" class="w-full">
                     </div>
-                    <div class="main__welcome__parts__steps__text partText" onclick="GoToStepsPage()">
-                        باانتخاب نوع گام مورد نظر توضیحات ، الگوی تمرینی و سرکلید مربوط به همان گام نمایش داده می‌شود.
+                    <div class="main__welcome__parts__steps__title partTitle text-main" id="stepsPartTitle"
+                        onclick="GoToStepsPage(), ChangePage()">
+                        گام ها
+                    </div>
+                    <div class="main__welcome__parts__steps__text partText">
+                        در این بخش می‌توانید انواع گام‌های موسیقی را با انتخاب نوع، ساختار، حالت و نت پایه بررسی کنید.
+                        نت‌های تشکیل‌دهنده هر گام، فواصل میان درجات و نحوه قرارگیری آن‌ها روی پنج‌خط حامل به‌صورت بصری
+                        نمایش داده می‌شوند. همچنین می‌توانید با تغییر گزینه‌ها، ساختار گام‌های مختلف را مقایسه کرده و با
+                        ویژگی‌ها و تفاوت‌های آن‌ها بیشتر آشنا شوید.
+                    </div>
+                    <div class="flex items-center gap-1 cursor-pointer sm:text-lg lg:text-base xl:text-lg hover:scale-110 transition-all text-main w-fit"
+                        onclick="GoToStepsPage(), ChangePage()">
+                        <p>
+                            ورود به بخش گام‌ها
+                        </p>
+                        <i data-lucide="move-left" class="mt-0.5"></i>
                     </div>
                 </div>
                 <div class="main__welcome__parts__distances part" onmouseover="MouseOverDistancesHandler()"
-                    onmouseleave="MouseLeaveDistancesHandler()" onclick="GoToDistancesPage(), ChangePage()">
-                    <div class="main__welcome__parts__distances__title partTitle" id="distancesPartTitle"
-                        onclick="GoToDistancesPage()">
-                        فواصل
-                        <svg onmouseover="MouseOverHandler()" class="SVGArrow" width="20px" height="20px"
-                            viewBox="0 -6.5 38 38" version="1.1" xmlns="http://www.w3.org/2000/svg"
-                            xmlns:xlink="http://www.w3.org/1999/xlink" fill="#ffffff" stroke="#ffffff">
-                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                            <g id="SVGRepo_iconCarrier">
-                                <title>left-arrow</title>
-                                <desc>Created with Sketch.</desc>
-                                <g id="icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-                                    <g id="ui-gambling-website-lined-icnos-casinoshunter"
-                                        transform="translate(-1641.000000, -158.000000)" fill="#ffffff"
-                                        fill-rule="nonzero">
-                                        <g id="1" transform="translate(1350.000000, 120.000000)">
-                                            <path
-                                                d="M317.812138,38.5802109 L328.325224,49.0042713 L328.41312,49.0858421 C328.764883,49.4346574 328.96954,49.8946897 329,50.4382227 L328.998248,50.6209428 C328.97273,51.0514917 328.80819,51.4628128 328.48394,51.8313977 L328.36126,51.9580208 L317.812138,62.4197891 C317.031988,63.1934036 315.770571,63.1934036 314.990421,62.4197891 C314.205605,61.6415481 314.205605,60.3762573 314.990358,59.5980789 L322.274264,52.3739093 L292.99947,52.3746291 C291.897068,52.3746291 291,51.4850764 291,50.3835318 C291,49.2819872 291.897068,48.3924345 292.999445,48.3924345 L322.039203,48.3917152 L314.990421,41.4019837 C314.205605,40.6237427 314.205605,39.3584519 314.990421,38.5802109 C315.770571,37.8065964 317.031988,37.8065964 317.812138,38.5802109 Z"
-                                                id="left-arrow"
-                                                transform="translate(310.000000, 50.500000) scale(-1, 1) translate(-310.000000, -50.500000) ">
-                                            </path>
-                                        </g>
-                                    </g>
-                                </g>
-                            </g>
-                        </svg>
+                    onmouseleave="MouseLeaveDistancesHandler()">
+                    <div>
+                        <img src="/images/home/distances.webp" alt="Intervals" class="w-full">
                     </div>
-                    <div class="main__welcome__parts__distances__text partText" onclick="GoToDistancesPage()">
-                        با انتخاب نوع و فاصلهٔ موردنظر، الگوی تمرینی مربوط به همان فاصله نمایش داده می‌شود.
+                    <div class="main__welcome__parts__distances__title partTitle text-main" id="distancesPartTitle"
+                        onclick="GoToDistancesPage(), ChangePage()">
+                        فواصل
+                    </div>
+                    <div class="main__welcome__parts__distances__text partText">
+                        با انتخاب نوع و فاصلهٔ موسیقایی موردنظر، نمونه و الگوی مربوط به آن روی پنج‌خط حامل نمایش داده
+                        می‌شود. در این بخش می‌توانید جایگاه نت‌ها، نحوه شکل‌گیری هر فاصله و تأثیر علامت‌های عرضی را
+                        بررسی کنید. همچنین با تغییر فاصله‌ها و مقایسه نمونه‌های مختلف، شناخت دقیق‌تری از ساختار فواصل
+                        موسیقی و تفاوت میان آن‌ها به دست آورید.
+                    </div>
+                    <div class="flex items-center gap-1 cursor-pointer sm:text-lg lg:text-base xl:text-lg hover:scale-110 transition-all text-main w-fit"
+                        onclick="GoToDistancesPage(), ChangePage()">
+                        <p>
+                            ورود به بخش فواصل
+                        </p>
+                        <i data-lucide="move-left" class="mt-0.5"></i>
                     </div>
                 </div>
             </div>
@@ -570,6 +533,8 @@
 <script src="Footer/Footer.js"></script>
 <script src="src/typed.min.js"></script>
 <script src="/Dependencies/lottie-player.js"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="/src/icons.js" defer></script>
 <script>
     window.addEventListener("DOMContentLoaded", function () {
         new Typed("#welcomeText", {
