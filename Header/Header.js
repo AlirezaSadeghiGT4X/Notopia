@@ -19,7 +19,7 @@ function GoToDistancesPage() {
 }
 function GoToStepsPage() {
     setTimeout(() => {
-        window.location.href = '/Steps/'
+        window.location.href = '/Scales/'
     }, 1000)
     CloseDropdown()
 }
