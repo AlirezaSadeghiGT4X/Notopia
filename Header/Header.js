@@ -13,7 +13,7 @@ function HideLoading() {
 }
 function GoToDistancesPage() {
     setTimeout(() => {
-        window.location.href = '/Distances/'
+        window.location.href = '/Intervals/'
     }, 1000)
     CloseDropdown()
 }
