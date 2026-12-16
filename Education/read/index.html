@@ -325,7 +325,112 @@
             </a>
         </div>
     </div>
-    <main dir="rtl" class="bg-[#141414] py-16 px-4 grow" onclick="CloseDropdown()">
+    <main dir="rtl" class="bg-[#141414] py-16 px-28 grow grid grid-cols-7 gap-16 place-content-between"
+        onclick="CloseDropdown()">
+        <article class="col-span-5 bg-white rounded-xl h-fit">
+        </article>
+        <aside class="col-span-2 bg-white rounded-xl h-fit">
+            <section class="w-full py-2 text-2xl text-center bg-main rounded-t-xl">
+                فهرست
+            </section>
+            <section class="p-8 flex flex-col gap-6">
+                <div>
+                    <span class="font-bold">مبانی موسیقی</span>
+                    <ul class="space-y-2 pr-8 my-2.5">
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(1,'definitions'), ChangePage()">
+                            تعاریف
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(1,'musical-notes-and-notes-on-the-piano'), ChangePage()">
+                            نت‌ها و نت‌ها روی پیانو
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(1,'the-staff'), ChangePage()">
+                            خطوط حامل
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(1,'key-signatures'), ChangePage()">
+                            سرکلید
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(1,'whole-steps-and-half-steps'), ChangePage()">
+                            پرده و نیم‌پرده
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(1,'sharps-flats-naturals'), ChangePage()">
+                            دیز، بمل و بکار
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(1,'note-and-rest-values'), ChangePage()">
+                            شکل و ارزش زمانی نت‌ها و سکوت‌ها
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(1,'time-signatures'), ChangePage()">
+                            میزان‌ها
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <span class="font-bold">فواصل موسیقیایی</span>
+                    <ul class="space-y-2 pr-8 my-2.5">
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(2,'definitions'), ChangePage()">
+                            تعاریف
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(2,'general-structure-of-intervals'), ChangePage()">
+                            شکل کلی فواصل
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(2,'types-of-intervals'), ChangePage()">
+                            انواع فواصل
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(2,'general-rules'), ChangePage()">
+                            قواعد کلی
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(2,'interval-inversion'), ChangePage()">
+                            معکوس فواصل
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(2,'consonant-and-dissonant-intervals'), ChangePage()">
+                            فواصل مطبوع و نامطبوع
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <span class="font-bold">گام‌های موسیقیایی</span>
+                    <ul class="space-y-2 pr-8 my-2.5 ">
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(3,'definitions'), ChangePage()">
+                            تعاریف
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(3,'types-of-scales'), ChangePage()">
+                            انواع گام‌ها
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(3,'circle-of-scales'), ChangePage()">
+                            دایره گام‌ها
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(3,'general-rules'), ChangePage()">
+                            قواعد کلی
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(3,'enharmonic-scales'), ChangePage()">
+                            گام‌های آنارمونیک
+                        </li>
+                        <li class="cursor-pointer hover:text-main transition-colors duration-300"
+                            onclick="Navigate(3,'chromatic-scales'), ChangePage()">
+                            گام‌های کروماتیک
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </aside>
     </main>
     <footer class="footer shrink-0" onclick="CancelShowingAboutBox(), CloseDropdown()" id="footer">
         <form>
