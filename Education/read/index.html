@@ -5,7 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#ffb638">
-    <title>Notopia - آموزش</title>
+    <title id="pageTitle">Notopia - آموزش</title>
     <link rel="stylesheet" href="/Styles/output.css">
     <link rel="stylesheet" href="/Header/Header.css" />
     <link rel="stylesheet" href="/Footer/Footer.css">
@@ -375,8 +375,8 @@
                     <span class="font-bold">فواصل موسیقیایی</span>
                     <ul class="space-y-2 pr-8 my-2.5">
                         <li class="cursor-pointer hover:text-main transition-colors duration-300"
-                            onclick="Navigate(2,'definitions'), ChangePage()">
-                            تعاریف
+                            onclick="Navigate(2,'definitions-of-intervals'), ChangePage()">
+                            تعاریف فواصل
                         </li>
                         <li class="cursor-pointer hover:text-main transition-colors duration-300"
                             onclick="Navigate(2,'general-structure-of-intervals'), ChangePage()">
@@ -387,8 +387,8 @@
                             انواع فواصل
                         </li>
                         <li class="cursor-pointer hover:text-main transition-colors duration-300"
-                            onclick="Navigate(2,'general-rules'), ChangePage()">
-                            قواعد کلی
+                            onclick="Navigate(2,'general-rules-of-intervals'), ChangePage()">
+                            قواعد کلی فواصل
                         </li>
                         <li class="cursor-pointer hover:text-main transition-colors duration-300"
                             onclick="Navigate(2,'interval-inversion'), ChangePage()">
@@ -404,8 +404,8 @@
                     <span class="font-bold">گام‌های موسیقیایی</span>
                     <ul class="space-y-2 pr-8 my-2.5 ">
                         <li class="cursor-pointer hover:text-main transition-colors duration-300"
-                            onclick="Navigate(3,'definitions'), ChangePage()">
-                            تعاریف
+                            onclick="Navigate(3,'definitions-of-scales'), ChangePage()">
+                            تعاریف گام‌ها
                         </li>
                         <li class="cursor-pointer hover:text-main transition-colors duration-300"
                             onclick="Navigate(3,'types-of-scales'), ChangePage()">
@@ -416,8 +416,8 @@
                             دایره گام‌ها
                         </li>
                         <li class="cursor-pointer hover:text-main transition-colors duration-300"
-                            onclick="Navigate(3,'general-rules'), ChangePage()">
-                            قواعد کلی
+                            onclick="Navigate(3,'general-rules-of-scales'), ChangePage()">
+                            قواعد کلی گام‌ها
                         </li>
                         <li class="cursor-pointer hover:text-main transition-colors duration-300"
                             onclick="Navigate(3,'enharmonic-scales'), ChangePage()">
@@ -508,6 +508,7 @@
     </footer>
 </body>
 <script src="/Education/read/read.js"></script>
+<script src="/Education/read/title.js"></script>
 <script src="/Header/Header.js"></script>
 <script src="/Footer/Footer.js"></script>
 <script src="/Dependencies/lottie-player.js"></script>
