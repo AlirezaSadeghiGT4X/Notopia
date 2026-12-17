@@ -14,5 +14,10 @@ for (let i = 0; i <= 19; i++) {
 if (index == 0) {
     index = 20
 }
+const persianTopic = persianTopics[index]
 //*Set tilte of page
-document.getElementById("pageTitle").innerHTML = "Notopia - "+ persianTopics[index] + " - آموزش"
+document.getElementById("pageTitle").innerHTML = "Notopia - " + persianTopic + " - آموزش"
+//*Change color of selceted topic in sidebar
+const selecetedTopic = [...document.querySelectorAll("*")].find(aTopic => aTopic.innerText == persianTopic)
+console.log(selecetedTopic)
+selecetedTopic.classList.add("text-dark")
